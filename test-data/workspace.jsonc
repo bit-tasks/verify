@@ -48,8 +48,5 @@
   },
   "teambit.workspace/workspace-config-files": {
     "enableWorkspaceConfigWrite": true
-  },
-  "teambit.harmony/bit": {
-    "engine": "1.11.42"
   }
 }
