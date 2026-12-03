@@ -65,7 +65,9 @@ jobs:
       - name: Initialize Bit
         uses: bit-tasks/init@v4
         with:
-            ws-dir: 'test-data'
+          ws-dir: 'test-data'
+          # test-data/workspace.jsonc pins Bit 1.11.42 which requires Node <24
+          node-version: '22.22'
       
       - name: Bit Verify (using built action)
         uses: ./
